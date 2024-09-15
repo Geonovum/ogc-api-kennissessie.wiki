@@ -6,7 +6,7 @@
 
 3. Switch to `Docker Desktop`
 
-4. The newly create Container is now on Docker Desktop and ready to be spun up. Go To `Images`
+4. The newly create Image is now on Docker Desktop and ready to be spun up. Go To `Images`
 
 5. Under `Actions`, hit the `Run` button (>) and a `Run a new container` window will appear. Unfold the `Optional settings`
 
