@@ -24,6 +24,25 @@ For the FOSS4G community 🐧, **OGC API - Features** represents a shift toward 
 - **Conformance declaration** ✅ – a machine-readable statement of which OGC API parts and extensions are implemented.  
 - **OpenAPI support** 📜 – standardized descriptions that can be used directly in developer tools.  
 
+```js
+// OGC API Common Part 1 - Core
+router.get("/", getLandingPage);
+
+// (OAPIF P1) Requirement 5 A: The server SHALL support the HTTP GET operation at the path /conformance
+router.get("/conformance", getConformance);
+
+// Every OGC Web API is expected to provide a definition that describes the capabilities of the
+// server and which can be used by developers to understand the API, by software clients to connect
+// to the server, or by development tools to support the implementation of servers and clients.
+// Requirement 3 and Permission 1
+router.get("/api", getAPI);
+router.get("/api.:ext", getAPI);
+```
+
+📎 [View source on GitHub](https://github.com/Geonovum/ogc-api-kennissessie/blob/969f9111220723699bb0265ac1365f0b89f802fc/src/routes/ogcapiCommonCommonPart1Core.js#L23-L34)
+
+
+
 ### Part 2 - Collections Geospatial data
 
 #### Key aspects
@@ -33,7 +52,4 @@ This modular approach ensures that different OGC APIs look and behave consistent
 
 In short, **OGC API - Common** is the **glue** 🧪 that makes the OGC API family coherent, discoverable, and interoperable—helping both implementers and users integrate geospatial APIs seamlessly 🌍.
 
-
-
-## OGC API Common routes
 
