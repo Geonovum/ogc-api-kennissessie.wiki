@@ -8,6 +8,8 @@ Understand OGC API Features, using this repo
 
 ### Processes
 
+### Records
+
 ## Data
 
 ### Data sets
