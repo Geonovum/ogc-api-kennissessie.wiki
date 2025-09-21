@@ -15,9 +15,9 @@ For the FOSS4G community, **OGC API - Features** represents a shift toward APIs 
 
 ## OGC API Common
 
-### Part 1 - Core
-
 **OGC API - Common** is the foundation of the new generation of OGC API standards. Instead of each API (Features, Coverages, Maps, Tiles, Records, etc.) defining its own way of handling core functions like landing pages, collection metadata, or conformance, OGC API - Common provides a **shared set of building blocks** .  
+
+### Part 1 - Core
 
 #### Key aspects
 - **Landing page** – a consistent entry point for every OGC API, exposing links to capabilities, collections, and documentation.  
