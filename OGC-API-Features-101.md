@@ -15,17 +15,25 @@ For the FOSS4G community 🐧, **OGC API - Features** represents a shift toward 
 
 ## OGC API Common
 
+### Part 1 - Core
+
 **OGC API - Common** is the foundation 🏗️ of the new generation of OGC API standards. Instead of each API (Features, Coverages, Maps, Tiles, Records, etc.) defining its own way of handling core functions like landing pages, collection metadata, or conformance, OGC API - Common provides a **shared set of building blocks** 🧩.  
 
-### Key aspects
+#### Key aspects
 - **Landing page** 🏠 – a consistent entry point for every OGC API, exposing links to capabilities, collections, and documentation.  
 - **Conformance declaration** ✅ – a machine-readable statement of which OGC API parts and extensions are implemented.  
-- **Collections** 📦 – a unified way to describe datasets (whether features, coverages, maps, or tiles) with metadata such as extent, CRS, and links.  
 - **OpenAPI support** 📜 – standardized descriptions that can be used directly in developer tools.  
+
+### Part 2 - Collections Geospatial data
+
+#### Key aspects
+- **Collections** 📦 – a unified way to describe datasets (whether features, coverages, maps, or tiles) with metadata such as extent, CRS, and links.  
 
 This modular approach ensures that different OGC APIs look and behave consistently. For example, a client that knows how to interact with *collections* in **OGC API - Features** will recognize the same structure in **OGC API - Coverages** or **OGC API - Maps**.  
 
 In short, **OGC API - Common** is the **glue** 🧪 that makes the OGC API family coherent, discoverable, and interoperable—helping both implementers and users integrate geospatial APIs seamlessly 🌍.
+
+
 
 ## OGC API Common routes
 
