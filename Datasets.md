@@ -1,5 +1,3 @@
-# Datasets
-
 This sample implementation comes with sample data from Amstelveen, taken from their [Open Data portal](https://data.amstelveen.nl).
 
 * NAP Bemchmarks
