@@ -48,6 +48,21 @@ router.get("/api.:ext", getAPI);
 #### Key aspects
 - **Collections** – a unified way to describe datasets (whether features, coverages, maps, or tiles) with metadata such as extent, CRS, and links.  
 
+```js
+// OGC API Common Part 2 - Collections
+
+// (OAPIF P1) Requirement 11 A: The server SHALL support the HTTP GET operation at the path /collections.
+// (OAPIC P2) Recommendation 1: An implementation of the /Collections Requirements Class SHOULD also
+//            implement the Core Conformance Class defined in OGC API - Common Part 1.
+// (OAPIC P2) Recommendation 2: An implementation of the /Collections Requirements Class SHOULD also
+//            implement the Landing Page Conformance Class defined in OGC API - Common Part 1.
+// (OAPIC P2) Requirement 2A. The API SHALL support the HTTP GET operation at the path /collections
+router.get("/collections", getCollections);
+```
+
+📎 [View source on GitHub](https://github.com/Geonovum/ogc-api-kennissessie/blob/969f9111220723699bb0265ac1365f0b89f802fc/src/routes/ogcapiCommonCommonPart2Collections.js#L17-L25)
+
+
 This modular approach ensures that different OGC APIs look and behave consistently. For example, a client that knows how to interact with *collections* in **OGC API - Features** will recognize the same structure in **OGC API - Coverages** or **OGC API - Maps**.  
 
 In short, **OGC API - Common** is the **glue** that makes the OGC API family coherent, discoverable, and interoperable—helping both implementers and users integrate geospatial APIs seamlessly.
