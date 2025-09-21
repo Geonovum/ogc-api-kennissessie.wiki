@@ -15,7 +15,6 @@ The root of the repo has a folder named `data` that will host all data for both 
 
 <img width="189" height="90" alt="Screenshot 2025-09-21 at 10 43 08" src="https://github.com/user-attachments/assets/33cb7684-e83b-422b-a8c7-82f3b2d75d63" />
 
-
 > The `data` folder is NOT copied to the Docker image!
 
 ## Sidecar file
