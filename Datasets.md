@@ -13,7 +13,7 @@ These datasets were chosen because of their geometry type, amount of records, da
 
 The root of the repo has a folder named `data` that will host all data for both API Features and API Processes (and in the future API-Records). Within `data`, the folder `datasets` hosts the geojson files and their associated metadata (as sidecars).
 
-> The `data` folder is NOT copied to Docker image! 
+> The `data` folder is NOT copied to the Docker image!
 
 <img width="189" height="90" alt="Screenshot 2025-09-21 at 10 43 08" src="https://github.com/user-attachments/assets/33cb7684-e83b-422b-a8c7-82f3b2d75d63" />
 
