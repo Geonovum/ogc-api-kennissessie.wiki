@@ -27,5 +27,4 @@ router.get("/collections/:collectionId/items", getItems);
 router.get("/collections/:collectionId/items/:featureId", getFeature);
 ```
 
-
-https://github.com/Geonovum/ogc-api-kennissessie/blob/969f9111220723699bb0265ac1365f0b89f802fc/src/routes/ogcapiFeaturesPart1.js#L26-L35
+📎 [View source on GitHub](https://github.com/Geonovum/ogc-api-kennissessie/blob/969f9111220723699bb0265ac1365f0b89f802fc/src/routes/ogcapiFeaturesPart1.js#L26-L35)
