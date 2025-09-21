@@ -67,4 +67,5 @@ This modular approach ensures that different OGC APIs look and behave consistent
 
 In short, **OGC API - Common** is the **glue** that makes the OGC API family coherent, discoverable, and interoperable—helping both implementers and users integrate geospatial APIs seamlessly.
 
+## OGC API Features
 
