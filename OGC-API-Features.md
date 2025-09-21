@@ -14,6 +14,12 @@ For the FOSS4G community, **OGC API - Features** represents a shift toward APIs 
 > AI generated blurb. Prompt: give me a 200 words description of OGC API Features for a technical audience at the FOSS4G meeting.
 
 ## OGC API Features
+
+#### Key aspects
+- **Collection** – .  
+- **Items** – .  
+- **Feature** – .  
+
 ```js
 // The server SHALL support the HTTP GET operation at the path /collections/{collectionId}.
 router.get("/collections/:collectionId", getCollection);
