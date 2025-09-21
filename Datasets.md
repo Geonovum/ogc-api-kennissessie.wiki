@@ -1,4 +1,4 @@
-This instructional sample implementation comes with sample data from Amstelveen, taken from their [Open Data portal](https://data.amstelveen.nl).
+This instructional sample implementation comes with sample data from the Dutch municipality [Amstelveen](https://amstelveen.nl), taken from their [Open Data portal](https://data.amstelveen.nl).
 
 * NAP Bemchmarks
 * Municipal border Amstelveen
