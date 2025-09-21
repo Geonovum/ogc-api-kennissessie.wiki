@@ -1,4 +1,4 @@
-**OGC API - Features** is the modern, standards-based successor to the classic OGC Web Feature Service (WFS). It provides a simple, RESTful interface for accessing, querying, and managing vector geospatial data over the web. Built on open web technologies such as HTTP, JSON, and OpenAPI, it makes feature data accessible in a developer-friendly way while ensuring interoperability across platforms and tools.  
+[**OGC API - Features**](https://ogcapi.ogc.org/features/) is the modern, standards-based successor to the classic OGC Web Feature Service (WFS). It provides a simple, RESTful interface for accessing, querying, and managing vector geospatial data over the web. Built on open web technologies such as HTTP, JSON, and OpenAPI, it makes feature data accessible in a developer-friendly way while ensuring interoperability across platforms and tools.  
 
 At its core, **OGC API - Features** exposes *collections* of features through resource-oriented endpoints. Clients can:  
 - retrieve metadata about available collections,  
