@@ -1,5 +1,5 @@
 # The Code
-The source code is made to be instructional, do not use in production environments.
+The source code is made to be instructional, do not use in production environments. The code is written with readability in mind, not performance.
 
 # Prepare to use / installation 
 
