@@ -35,5 +35,9 @@ Accessible URLs:
 ```
 
 ## HTML
+Head to one of the address above in your favorite browser.
 
 ## Bruno
+The repo has a bruno directory with all calls. Make sure you set the `environment`!
+
+## QGIS
