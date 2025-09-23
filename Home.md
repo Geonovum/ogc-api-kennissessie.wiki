@@ -1,4 +1,4 @@
-Understand OGC API Features, using this repo
+The repo wiki that helps you understand OGC API Features
 
 ## Specification
 
