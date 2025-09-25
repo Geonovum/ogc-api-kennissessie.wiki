@@ -4,7 +4,7 @@ The repo wiki that helps you understand OGC API Features
 
 ## Specification
 
-OGC API's are RESTful. This wiki assumes you are facility with the REST concepts and HTTP concepts.
+OGC API's are RESTful. This wiki assumes you are familiar with HTTP-API concepts.
 
 ### Features
 * [Common](https://github.com/Geonovum/ogc-api-kennissessie/wiki/OGC-API-Common)
