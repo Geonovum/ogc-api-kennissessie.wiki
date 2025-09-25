@@ -16,9 +16,9 @@ For the FOSS4G community, **OGC API - Features** represents a shift toward APIs 
 ## OGC API Features
 
 #### Key aspects
-- **Collection** – .  
-- **Items** – .  
-- **Feature** – .  
+- **Collection** – A collection of datasets.  
+- **Items** – All items (records) of 1 dataset.  
+- **Feature** – a single feature/item of the items.  
 
 ```js
 // The server SHALL support the HTTP GET operation at the path /collections/{collectionId}.
