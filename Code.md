@@ -3,9 +3,6 @@ The source code is made to be instructional, do not use in production environmen
 
 # Prepare to use / installation 
 
-## Online
-The code has been deployed, ready to use, in the cloud (Docker instance) on https://api.delathouwer.me/foss4gbe/v1
-
 ## Docker
 The code can be deployed in a local Docker, see `docker-hub-build.sh`
 
